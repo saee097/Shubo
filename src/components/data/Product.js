@@ -1,18 +1,51 @@
 // Navlinks
-export const Navlinks = [
-  { name: "Store", title: "Store", link: "store" },
-  { name: "Mac", title: "Mac", link: "mac" },
-  { name: "Ipad", title: "Ipad", link: "ipad" },
-  { name: "Iphone", title: "Iphone", link: "iphone" },
-  { name: "Watches", title: "Watches", link: "watches" },
-  { name: "Airpods", title: "Airpods", link: "airpods" },
-  { name: "Tv & Home", title: "Tv & Home", link: "Tv-&-home" },
-  { name: "Entertainment", title: "Entertainment", link: "entertainment" },
-  { name: "Accessories", title: "Accessories", link: "accessories" },
+
+export const Footerlinks1 = [
+  { name: "Store", link: "store" },
+  { name: "Mac", link: "mac" },
+  { name: "Ipad", link: "ipad" },
+  { name: "Iphone", link: "iphone" },
+  { name: "Watches", link: "watches" },
+  { name: "Airpods", link: "airpods" },
+  { name: "Tv & Home", link: "Tv-&-home" },
+  { name: "Entertainment", link: "entertainment" },
+  { name: "Accessories", link: "accessories" },
+];
+export const Footerlinks2 = [
+  { name: "Gift Cards", link: "gift-cards" },
+  { name: "Certified Refurbished", link: "certified-refurbished" },
+  { name: "Trade-In", link: "trade-in" },
+  { name: "Financing", link: "financing" },
+  { name: "Carrier Deals", link: "carrier-deals" },
+  { name: "Apple Events", link: "apple-events" },
+  { name: "Blogs & News", link: "blogs-news" },
 ];
 
-//  Products Images List
+export const Footerlinks3 = [
+  { name: "New Arrivals", link: "new-arrivals" },
+  { name: "Featured Products", link: "featured-products" },
+  { name: "Tutorials & How-Tos", link: "tutorials-&-how-tos" },
+  { name: "Promotions & Offers", link: "promotions-&-offers" },
+  { name: "Community Forums", link: "community-forums" },
+  { name: "Customer Reviews", link: "customer-reviews" },
+];
 
+export const Footerlinks4 = [
+  { name: "Login/Register", link: "login" },
+  { name: "My Account", link: "account" },
+  { name: "Order Status", link: "order-status" },
+  { name: "Order History", link: "order-history" },
+  { name: "Track My Order", link: "track-order" },
+];
+export const Footerlinks5 = [
+  { name: "Forgot Password", link: "store" },
+  { name: "Shipping Rates", link: "mac" },
+  { name: "Return Policy", link: "ipad" },
+  { name: "About Proposition 65", link: "iphone" },
+  { name: "FAQs", link: "watches" },
+  { name: "Contact Info", link: "airpods" },
+];
+//  Products Images List
 import img1 from "../images/iphones/iphone-16/16-3.jpg";
 import img2 from "../images/iphones/iphone-16/16-3.jpg";
 import img3 from "../images/iphones/iphone-16/16-3.jpg";
@@ -25,6 +58,12 @@ import img9 from "../images/iphones/iphone-16/16-3.jpg";
 import img10 from "../images/iphones/iphone-16/16-3.jpg";
 import img11 from "../images/iphones/iphone-16/16-3.jpg";
 import img12 from "../images/iphones/iphone-16/16-3.jpg";
+import charger from "../images/charger.png";
+import watch from "../images/watch.png";
+import mob from "../images/mob.png";
+import maco from "../images/maco.jpg";
+import mobbunch from "../images/mobbunch.png";
+import store from "../images/store.png";
 
 //  Products List
 export const Products = [
@@ -171,5 +210,123 @@ export const Products = [
     rating: "★★★★★",
     reviews: "2.1k reviews",
     stock: "in stock",
+  },
+];
+
+// Home cards
+
+export const Homecards = [
+  {
+    id: 1,
+    image: charger,
+    category: "accessories",
+    title: "Pre Tech Accessories for Everyday Use",
+    price: "$10",
+    cprice: "$15",
+  },
+  {
+    id: 2,
+    image: watch,
+    category: "watches",
+    title: "Ultimate Apple Watch for Intelligent Living",
+    price: "$20",
+    cprice: "$30",
+  },
+  {
+    id: 3,
+    image: mob,
+    category: "iphones",
+    title: "Elite iPhone for Effortless Performance",
+    price: "$200",
+    cprice: "$300",
+  },
+  {
+    id: 4,
+    image: maco,
+    category: "mac",
+    title: "Premium Mac  for Seamless Performance",
+    price: "$300",
+    cprice: "$350",
+  },
+  {
+    id: 5,
+    image: mobbunch,
+    category: "phones",
+    title: "Smart Performance, Made Simple",
+    price: "$300",
+    cprice: "$360",
+  },
+  {
+    id: 6,
+    image: store,
+    category: "ipad",
+    title: "Next-Level iPad with Limitless Possibilities ",
+    price: "$250",
+    cprice: "$300",
+  },
+];
+
+// 3rd section
+import airbuds from "../images/airbuds.jpg";
+import electronics from "../images/electronics.jpg";
+import iphone from "../images/iphone.jpg";
+import laptop from "../images/laptop.jpg";
+import mac from "../images/mac.jpg";
+import entertainment from "../images/entertainment.jpg";
+
+export const Homecards1 = [
+  {
+    name: "My Try March, 26, 2026",
+    id: 1,
+    image: airbuds,
+    title: "Next-Gen Wireless Earbuds with Immersive Sound ",
+    subtitle:
+      "Discover premium wireless earbuds designed to elevate your listening experience from powerful and clear sound.",
+    item: "3 items",
+  },
+  {
+    id: 2,
+    image: electronics,
+    name: "My Try March, 26, 2026",
+    title: "Top Trending Smart Electronics For You ",
+    subtitle:
+      "Advanced electronic devices designed to enhance your daily life from high-performance gadgets to  smart technology.",
+    item: "4 items",
+  },
+  {
+    id: 3,
+    image: iphone,
+    name: "My Try March, 26, 2026",
+    title: "Latest iPhone  with Powerful Performance",
+    subtitle:
+      "Explore the latest iPhone innovations built to elevate your daily life, powerful performance,   effortless connectivity.",
+    item: "12 items",
+  },
+  {
+    id: 4,
+    image: laptop,
+    name: "My Try March, 26, 2026",
+    title: "High-Performance Laptops for Work, Gaming ",
+    subtitle:
+      "Experience cutting-edge laptops have striking design, lightning-fast performance, smart multitasking.",
+    item: "3 items",
+  },
+  {
+    id: 5,
+    image: mac,
+    name: "My Try March, 26, 2026",
+    title: "Best Mac Innovations for Everyday Excellence",
+    subtitle:
+      "Unleash the power of innovation with Mac from sleek, high-performance devices that simplify your everyday life",
+    item: "3 items",
+  },
+  {
+    id: 6,
+    image: entertainment,
+    name: "My Try March, 26, 2026",
+    title: "Top Entertainment for Unforgettable Experiences",
+    subtitle:
+      "Discover cutting-edge gadgets that bring entertainment to life from high-performance devices to smart essentials.",
+    item: "3 items",
   },
 ];

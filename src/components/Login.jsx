@@ -49,8 +49,8 @@ function Login() {
 
   return (
     <>
-      <div className="min-h-screen flex items-center justify-center py-6 px-4 sm:px-6 lg:px-8 bg-gray-50">
-        <div className="w-full max-w-md bg-gray-100 p-6 sm:p-8 rounded-lg border border-gray-200 shadow-lg">
+      <div className="min-h-screen flex items-center justify-center border border-gray-200 py-6 px-4 sm:px-6 lg:px-8 bg-gray-100">
+        <div className="w-full max-w-md bg-white p-6 sm:p-8 rounded-lg border border-gray-100 shadow-lg">
           <Link
             to="/"
             className="flex items-center gap-2 pb-4 text-[#AE4343] font-semibold"
@@ -119,6 +119,14 @@ function Login() {
             >
               Login
             </button>
+            <div className="flex px-8 items-center gap-3 w-full my-4">
+              <div className="flex-1 border-t border-gray-200"></div>
+
+              <p className="text-sm ">or Continue with</p>
+
+              <div className="flex-1 border-t border-gray-200"></div>
+            </div>
+
             <button
               type="submit"
               className="w-full flex justify-center items-center  bg-white/80 mt-4 py-2 gap-2 sm:py-3 border border-gray-200 shadow-sm text-black/90 rounded-lg font-semibold text-sm sm:text-base transition-all duration-300 cursor-pointer"
@@ -143,7 +151,7 @@ function Login() {
 
           <p className="text-center mt-6 text-gray-600 text-sm sm:text-base">
             Don't have an account?
-            <Link to="/signup" className="text-[#AE4343] px-1 hover:underline">
+            <Link to="/account" className="text-[#AE4343] px-1 hover:underline">
               Sign Up
             </Link>
           </p>

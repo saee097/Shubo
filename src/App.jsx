@@ -5,7 +5,7 @@ import Footer from "./components/Footer/Footer.jsx";
 
 // login & register
 import Login from "./components/Login.jsx";
-import Signup from "./components/Signup.jsx";
+import Account from "./components/Account.jsx";
 
 // All pages
 import Home from "./components/pages/Home.jsx";
@@ -15,11 +15,11 @@ import Ipad from "./components/pages/Ipad.jsx";
 import Iphone from "./components/pages/Iphone.jsx";
 import Watches from "./components/pages/Watches.jsx";
 import Airpods from "./components/pages/Airpods.jsx";
-import Tvhome from "./components/pages/Tvhome.jsx";
+import Electronics from "./components/pages/Electronics.jsx";
 import Entertainment from "./components/pages/Entertainment.jsx";
 import Accessories from "./components/pages/Accessories.jsx";
 
-const hidenHeaderFooterRoutes = ["/login", "/signup"];
+const hidenHeaderFooterRoutes = ["/login", "/account"];
 function AppLayout({ children }) {
   const location = useLocation();
   const hideHeaderFooter = hidenHeaderFooterRoutes.includes(location.pathname);
@@ -39,7 +39,7 @@ function App() {
         <AppLayout>
           <Routes>
             <Route path="/login" element={<Login />} />
-            <Route path="/signup" element={<Signup />} />
+            <Route path="/account" element={<Account />} />
             <Route path="/" element={<Home />} />
             <Route path="/store" element={<Store />} />
             <Route path="/mac" element={<Mac />} />
@@ -47,7 +47,7 @@ function App() {
             <Route path="/iphone" element={<Iphone />} />
             <Route path="/watches" element={<Watches />} />
             <Route path="/airpods" element={<Airpods />} />
-            <Route path="/Tv-&-home" element={<Tvhome />} />
+            <Route path="/electronics" element={<Electronics />} />
             <Route path="/entertainment" element={<Entertainment />} />
             <Route path="/accessories" element={<Accessories />} />
           </Routes>

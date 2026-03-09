@@ -1,17 +1,17 @@
-import React from "react";
 import { Link } from "react-router-dom";
-import { Navlinks } from "../data/Product.js";
+import { Navlinks } from "../Header/Navlinks.js";
 import Topbar from "./Topbar.jsx";
 import Downbar from "./Downbar.jsx";
 function Header() {
   return (
-    <div className="">
+    <div className="w-full overflow-x-hidden">
       <Topbar />
-      <nav className="px-16 flex  justify-between text-base font-semibold uppercase">
-        {Navlinks.map((items) => {
+      <nav className="hidden lg:flex px-4 sm:px-8 md:px-12 lg:px-16 flex-wrap justify-center sm:justify-between items-center gap-y-2 gap-x-4 text-sm sm:text-base font-semibold uppercase">
+        {Navlinks.map((items, index) => {
           return (
             <Link
-              className="text-gray-600 hover:text-gray-500 transition-all duration-300"
+              key={index}
+              className="text-gray-600 hover:text-gray-500 transition-all duration-300 whitespace-nowrap"
               to={items.link}
               title={items.title}
             >

@@ -3,7 +3,7 @@ import { BsApple } from "react-icons/bs";
 import { useFormik } from "formik";
 import Fimg from "./images/front.jpg";
 
-function Signup() {
+function Account() {
   const navigate = useNavigate();
 
   const formik = useFormik({
@@ -37,7 +37,7 @@ function Signup() {
       const users = JSON.parse(localStorage.getItem("users")) || [];
       const emailExists = users.some((user) => user.email === values.email);
       if (emailExists) {
-        alert("Email already registered ");
+        alert("Email already registered.");
         return;
       }
 
@@ -52,9 +52,9 @@ function Signup() {
 
   return (
     <>
-      <div className="min-h-screen flex items-center justify-center bg-gray-50 px-4 py-6">
+      <div className="min-h-screen flex items-center justify-center border border-gray-200 bg-gray-50 px-4 py-6">
         {/* Container */}
-        <div className="flex flex-col md:flex-row w-full max-w-5xl bg-white shadow-2xl rounded-lg overflow-hidden">
+        <div className="flex flex-col md:flex-row w-full max-w-5xl bg-white shadow-lg rounded-lg overflow-hidden">
           {/* Image - hidden on small devices */}
           <div className="md:w-1/2 hidden md:block relative">
             <img
@@ -106,7 +106,7 @@ function Signup() {
                     id="name"
                     name="name"
                     onChange={formik.handleChange}
-                    onBlur={formik.handleBlur}
+                   
                     value={formik.values.name}
                     className="w-full py-2 px-3 border rounded-lg outline-none border-gray-400 bg-white sm:py-3 sm:px-4"
                   />
@@ -129,7 +129,7 @@ function Signup() {
                     id="email"
                     name="email"
                     onChange={formik.handleChange}
-                    onBlur={formik.handleBlur}
+                  
                     value={formik.values.email}
                     className="w-full py-2 px-3 border rounded-lg outline-none border-gray-400 bg-white sm:py-3 sm:px-4"
                   />
@@ -152,7 +152,7 @@ function Signup() {
                     id="password"
                     name="password"
                     onChange={formik.handleChange}
-                    onBlur={formik.handleBlur}
+                
                     value={formik.values.password}
                     className="w-full py-2 px-3 border rounded-lg outline-none border-gray-400 bg-white sm:py-3 sm:px-4"
                   />
@@ -175,7 +175,7 @@ function Signup() {
                     id="confirm_password"
                     name="confirm_password"
                     onChange={formik.handleChange}
-                    onBlur={formik.handleBlur}
+                    
                     value={formik.values.confirm_password}
                     className="w-full py-2 px-3 border rounded-lg outline-none border-gray-400 bg-white sm:py-3 sm:px-4"
                   />
@@ -234,4 +234,4 @@ function Signup() {
   );
 }
 
-export default Signup;
+export default Account;
