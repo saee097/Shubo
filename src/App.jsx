@@ -1,4 +1,5 @@
 import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
+
 // header & footer
 import Header from "./components/Header/Header.jsx";
 import Footer from "./components/Footer/Footer.jsx";
@@ -18,6 +19,7 @@ import Airpods from "./components/pages/Airpods.jsx";
 import Electronics from "./components/pages/Electronics.jsx";
 import Entertainment from "./components/pages/Entertainment.jsx";
 import Accessories from "./components/pages/Accessories.jsx";
+import ProductDetails from "./components/pages/ProductDetails.jsx";
 
 const hidenHeaderFooterRoutes = ["/login", "/account"];
 function AppLayout({ children }) {
@@ -38,6 +40,7 @@ function App() {
       <BrowserRouter>
         <AppLayout>
           <Routes>
+             
             <Route path="/login" element={<Login />} />
             <Route path="/account" element={<Account />} />
             <Route path="/" element={<Home />} />
@@ -50,6 +53,7 @@ function App() {
             <Route path="/electronics" element={<Electronics />} />
             <Route path="/entertainment" element={<Entertainment />} />
             <Route path="/accessories" element={<Accessories />} />
+            <Route path="/product/:id" element={<ProductDetails />} />
           </Routes>
         </AppLayout>
       </BrowserRouter>
