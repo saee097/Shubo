@@ -73,11 +73,12 @@ export const Products = [
     name: "iPhone 17 Pro X-Series",
     title: "iPhone 17 Pro X-Series",
     categary: "iphone",
-    price: "$450",
+    price: "$1",
     cprice: "$500",
     rating: "★★★★★",
     reviews: "1k reviews",
     stock: "in stock",
+      paragraph:"1-paragraph"
   },
   {
     id: 2,
@@ -85,10 +86,11 @@ export const Products = [
     name: "iPhone 17 Pro Founders ",
     title: "iPhone 17 Pro Founders ",
     categary: "iphone",
-    price: "$250",
+    price: "$2",
     rating: "★★★★★",
     reviews: "12k reviews",
     stock: "low stock",
+      paragraph:"2-paragraph"
   },
 
   {
@@ -97,11 +99,12 @@ export const Products = [
     name: "iPhone 17 Pro Black Label",
     title: "iPhone 17 Pro Black Label",
     categary: "iphone",
-    price: "$380",
+    price: "$3",
     cprice: "$400",
     rating: "★★★★★",
     reviews: "60 reviews",
     stock: "in stock",
+      paragraph:"3-paragraph"
   },
 
   {
@@ -110,11 +113,12 @@ export const Products = [
     name: "iPhone 17 Pro Limited",
     title: "iPhone 17 Pro Limited",
     categary: "iphone",
-    price: "$350",
+    price: "$4",
     cprice: "$380",
     rating: "★★★★★",
     reviews: "3k reviews",
     stock: "in stock",
+      paragraph:"4-paragraph"
   },
 
   {
@@ -123,10 +127,11 @@ export const Products = [
     name: "iPhone 17 Pro Pro-X",
     title: "iPhone 17 Pro Pro-X",
     categary: "iphone",
-    price: "$350",
+    price: "$5",
     rating: "★★★★★",
     reviews: "300 reviews",
     stock: "in stock",
+      paragraph:"5-paragraph"
   },
 
   {
@@ -135,9 +140,10 @@ export const Products = [
     name: "iPhone 17 Pro Legacy",
     title: "iPhone 17 Pro Legacy",
     categary: "iphone",
-    price: "$350",
+    price: "$6",
     rating: "★★★★★",
     stock: "in stock",
+      paragraph:"6-paragraph"
   },
 
   {
@@ -146,10 +152,11 @@ export const Products = [
     name: "iPhone 17 Pro – Aura Series",
     title: "iPhone 17 Pro – Aura Series",
     categary: "iphone",
-    price: "$350",
+    price: "$7",
     rating: "★★★",
     reviews: "120 reviews",
     stock: "in stock",
+      paragraph:"7-paragraph"
   },
 
   {
@@ -158,10 +165,11 @@ export const Products = [
     name: "iPhone 17 Pro – Apex Series",
     title: "iPhone 17 Pro – Apex Series",
     categary: "iphone",
-    price: "$350",
+    price: "$8",
     rating: "★★★★★",
     reviews: "30 reviews",
     stock: "in stock",
+      paragraph:"8-paragraph"
   },
 
   {
@@ -170,10 +178,11 @@ export const Products = [
     name: "iPhone 17 Pro Pro-X",
     title: "iPhone 17 Pro Pro-X",
     categary: "iphone",
-    price: "$350",
+    price: "$9",
     rating: "★★★★",
     reviews: "98 reviews",
     stock: "in stock",
+      paragraph:"9-paragraph"
   },
 
   {
@@ -182,10 +191,11 @@ export const Products = [
     name: "iPhone 17 Pro Legacy",
     title: "iPhone 17 Pro Legacy",
     categary: "iphone",
-    price: "$350",
+    price: "$10",
     rating: "★★★★★",
     reviews: "4k reviews",
     stock: "in stock",
+      paragraph:"10-paragraph"
   },
 
   {
@@ -194,10 +204,11 @@ export const Products = [
     name: "iPhone 17 Pro – Aura Series",
     title: "iPhone 17 Pro – Aura Series",
     categary: "iphone",
-    price: "$350",
+    price: "$11",
     rating: "★★★★★",
     reviews: "120 reviews",
     stock: "low stock",
+      paragraph:"11-paragraph"
   },
 
   {
@@ -206,10 +217,11 @@ export const Products = [
     name: "iPhone 17 Pro – Apex Series",
     title: "iPhone 17 Pro – Apex Series",
     categary: "iphone",
-    price: "$350",
+    price: "$12",
     rating: "★★★★★",
     reviews: "2.1k reviews",
     stock: "in stock",
+    paragraph:"12-paragraph"
   },
 ];
 
@@ -223,6 +235,7 @@ export const Homecards = [
     title: "Pre Tech Accessories for Everyday Use",
     price: "$10",
     cprice: "$15",
+  
   },
   {
     id: 2,

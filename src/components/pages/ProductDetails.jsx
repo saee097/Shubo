@@ -57,9 +57,7 @@ function ProductDetails() {
           </div>
 
           <p className="text-gray-600 leading-relaxed">
-            This is a premium Apple device with powerful performance,
-            advanced camera system, and beautiful design. Perfect for
-            professional photography, gaming, and everyday use.
+          {product.paragraph}
           </p>
 
           <button className="mt-4 px-6 py-3 bg-[#AE4343] text-white rounded-lg hover:bg-[#AE4343]/90 transition">

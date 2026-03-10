@@ -5,7 +5,6 @@ import { useFormik } from "formik";
 import { FcGoogle } from "react-icons/fc";
 import { ImAppleinc } from "react-icons/im";
 import { FaFacebookF } from "react-icons/fa6";
-
 import { ToastContainer, toast } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 
@@ -119,7 +118,7 @@ function Login() {
                 onChange={formik.handleChange}
                 onBlur={formik.handleBlur}
                 value={formik.values.password}
-                className="w-full py-2 px-3 border rounded-lg outline-none border-gray-500 bg-white/50 sm:py-3 sm:px-4"
+                className=" w-full py-2 px-3 border rounded-lg outline-none border-gray-500 bg-white/50 sm:py-3 sm:px-4   "
               />
 
               {formik.touched.password && formik.errors.password && (
@@ -143,7 +142,7 @@ function Login() {
             </div>
 
             <button
-              type="submit"
+              type="button"
               className="w-full flex justify-center items-center bg-white/80 mt-4 py-2 gap-2 sm:py-3 border border-gray-200 shadow-sm text-black/90 rounded-lg font-semibold text-sm sm:text-base transition-all duration-300 cursor-pointer"
             >
               <FcGoogle size={25} /> Google
@@ -151,14 +150,14 @@ function Login() {
 
             <div className="flex gap-3">
               <button
-                type="submit"
+                type="button"
                 className="w-full flex justify-center gap-1 items-center mt-4 py-2 sm:py-3 border border-gray-200 shadow-sm bg-white/80 text-black/90 hover:bg-black/90 hover:text-white rounded-lg font-semibold text-sm sm:text-base transition-all duration-200 cursor-pointer"
               >
                 <ImAppleinc size={20} /> Apple
               </button>
 
               <button
-                type="submit"
+                type="button"
                 className="w-full flex gap-1 justify-center bg-white/80 items-center mt-4 py-2 sm:py-3 border border-gray-200 shadow-sm text-black/90 rounded-lg font-semibold text-sm sm:text-base transition-all duration-300 cursor-pointer"
               >
                 <FaFacebookF size={20} /> Facebook

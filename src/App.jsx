@@ -1,5 +1,4 @@
 import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
-
 // header & footer
 import Header from "./components/Header/Header.jsx";
 import Footer from "./components/Footer/Footer.jsx";
@@ -40,8 +39,8 @@ function App() {
       <BrowserRouter>
         <AppLayout>
           <Routes>
-             
             <Route path="/login" element={<Login />} />
+           
             <Route path="/account" element={<Account />} />
             <Route path="/" element={<Home />} />
             <Route path="/store" element={<Store />} />
