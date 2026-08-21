@@ -205,13 +205,13 @@ function Account() {
 
                 {/* TERMS */}
                 <div className="flex items-center mt-3">
-                  <input
+                 <input
                     type="checkbox"
                     name="terms"
                     onChange={formik.handleChange}
                     checked={formik.values.terms}
                     className="h-4 w-4"
-                  />
+                  /> 
 
                   <label className="pl-2 text-gray-600">
                     Accept terms & conditions

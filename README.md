@@ -1,16 +1,83 @@
-# React + Vite
+# Shubo
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern e-commerce web application inspired by the Apple Store, built with React and Vite. Shubo provides a sleek shopping experience for browsing and purchasing Apple products including Mac, iPad, iPhone, Watches, AirPods, and accessories.
 
-Currently, two official plugins are available:
+## Tech Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **React 19** - UI library
+- **Vite** - Build tool and dev server
+- **Tailwind CSS 4** - Styling
+- **React Router 7** - Client-side routing
+- **Formik + Yup** - Form handling and validation
+- **Axios** - HTTP client
+- **Framer Motion** - Animations
+- **React Toastify** - Toast notifications
+- **React Icons** - Icon library
+- **ESLint** - Code linting
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Product browsing by category (Mac, iPad, iPhone, Watches, AirPods, etc.)
+- Product detail pages
+- User authentication (login/register)
+- Shopping cart functionality
+- Responsive design with Tailwind CSS
+- Smooth animations and transitions
+- Form validation
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+
+- Node.js >= 18
+- npm or yarn
+
+### Installation
+
+```bash
+# Install dependencies
+npm install
+
+# Start development server
+npm run dev
+
+# Build for production
+npm run build
+
+# Preview production build
+npm run preview
+
+# Run linter
+npm run lint
+```
+
+## Project Structure
+
+```
+src/
+├── components/
+│   ├── Header/
+│   ├── Footer/
+│   ├── Login.jsx
+│   ├── Account.jsx
+│   ├── data/
+│   │   └── Product.js
+│   └── pages/
+│       ├── Home.jsx
+│       ├── Store.jsx
+│       ├── Mac.jsx
+│       ├── Ipad.jsx
+│       ├── Iphone.jsx
+│       ├── Watches.jsx
+│       ├── Airpods.jsx
+│       ├── Electronics.jsx
+│       ├── Entertainment.jsx
+│       ├── Accessories.jsx
+│       └── ProductDetails.jsx
+├── App.jsx
+└── main.jsx
+```
+
+## License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.

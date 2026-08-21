@@ -57,7 +57,7 @@ import img8 from "../images/iphones/iphone-16/16-3.jpg";
 import img9 from "../images/iphones/iphone-16/16-3.jpg";
 import img10 from "../images/iphones/iphone-16/16-3.jpg";
 import img11 from "../images/iphones/iphone-16/16-3.jpg";
-import img12 from "../images/iphones/iphone-16/16-3.jpg";
+import img12 from "../images/iphones/iphone-12/12-8.jpg";
 import charger from "../images/charger.png";
 import watch from "../images/watch.png";
 import mob from "../images/mob.png";
@@ -78,7 +78,7 @@ export const Products = [
     rating: "★★★★★",
     reviews: "1k reviews",
     stock: "in stock",
-      paragraph:"1-paragraph"
+      paragraph:"1-paragraph",
   },
   {
     id: 2,
@@ -90,7 +90,7 @@ export const Products = [
     rating: "★★★★★",
     reviews: "12k reviews",
     stock: "low stock",
-      paragraph:"2-paragraph"
+      paragraph:"2-paragraph",
   },
 
   {
@@ -104,7 +104,7 @@ export const Products = [
     rating: "★★★★★",
     reviews: "60 reviews",
     stock: "in stock",
-      paragraph:"3-paragraph"
+      paragraph:"3-paragraph",
   },
 
   {
@@ -118,7 +118,7 @@ export const Products = [
     rating: "★★★★★",
     reviews: "3k reviews",
     stock: "in stock",
-      paragraph:"4-paragraph"
+      paragraph:"4-paragraph",
   },
 
   {
@@ -131,7 +131,7 @@ export const Products = [
     rating: "★★★★★",
     reviews: "300 reviews",
     stock: "in stock",
-      paragraph:"5-paragraph"
+      paragraph:"5-paragraph",
   },
 
   {
@@ -143,7 +143,7 @@ export const Products = [
     price: "$6",
     rating: "★★★★★",
     stock: "in stock",
-      paragraph:"6-paragraph"
+      paragraph:"6-paragraph",
   },
 
   {
@@ -156,7 +156,7 @@ export const Products = [
     rating: "★★★",
     reviews: "120 reviews",
     stock: "in stock",
-      paragraph:"7-paragraph"
+      paragraph:"7-paragraph",
   },
 
   {
@@ -169,7 +169,7 @@ export const Products = [
     rating: "★★★★★",
     reviews: "30 reviews",
     stock: "in stock",
-      paragraph:"8-paragraph"
+      paragraph:"8-paragraph",
   },
 
   {
@@ -182,7 +182,7 @@ export const Products = [
     rating: "★★★★",
     reviews: "98 reviews",
     stock: "in stock",
-      paragraph:"9-paragraph"
+      paragraph:"9-paragraph",
   },
 
   {
@@ -195,7 +195,8 @@ export const Products = [
     rating: "★★★★★",
     reviews: "4k reviews",
     stock: "in stock",
-      paragraph:"10-paragraph"
+      paragraph:"10-paragraph",
+     
   },
 
   {
@@ -208,11 +209,12 @@ export const Products = [
     rating: "★★★★★",
     reviews: "120 reviews",
     stock: "low stock",
-      paragraph:"11-paragraph"
+      paragraph:"11-paragraph",
+     
   },
 
   {
-    id: 12,
+    id:12 ,
     image: img12,
     name: "iPhone 17 Pro – Apex Series",
     title: "iPhone 17 Pro – Apex Series",
@@ -221,7 +223,8 @@ export const Products = [
     rating: "★★★★★",
     reviews: "2.1k reviews",
     stock: "in stock",
-    paragraph:"12-paragraph"
+    paragraph:"12-paragraph",
+   
   },
 ];
 

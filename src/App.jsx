@@ -7,8 +7,8 @@ import Footer from "./components/Footer/Footer.jsx";
 import Login from "./components/Login.jsx";
 import Account from "./components/Account.jsx";
 
-// All pages
-import Home from "./components/pages/Home.jsx";
+// All pages 
+import Home from "./components/pages/Home.jsx"; 
 import Store from "./components/pages/Store.jsx";
 import Mac from "./components/pages/Mac.jsx";
 import Ipad from "./components/pages/Ipad.jsx";
